@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get to know Firhan Adib through an interactive personal website.">
+  <title>Firhan Adib — The Human Side</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div class="cursor-dot"></div><div class="cursor-ring"></div>
+  <div class="noise"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">F.</span><span>FIRHAN <i>ADIB</i></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a><a href="background.html">The Story</a><a href="edu.html">Education</a><a href="exp.html">Experience</a><a href="gallery.html">Gallery</a>
+    </nav>
+    <button class="theme-button" aria-label="Change colour theme"><span class="theme-dot"></span><span>THEME</span><b>↗</b></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> A LITTLE LOOK INTO MY WORLD <span class="eyebrow-line"></span> 01 / 05</div>
+        <h1>Not just a<br><span class="outline-text">profile.</span><br>A whole <em>person.</em></h1>
+        <p class="hero-intro">Hey, I'm <strong>Firhan Adib</strong> — a work in progress, a car enthusiast, and someone with plenty of stories still being written.</p>
+        <div class="hero-actions"><a class="button button-dark" href="background.html">Get to know me <span>↗</span></a><a class="text-link" href="#quick-facts">Explore the page <span>↓</span></a></div>
+        <div class="hero-footnote"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>EST. 20—</span></div>
+      </div>
+      <div class="hero-visual reveal delay-2">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="portrait-frame" id="portraitFrame" tabindex="0" role="button" aria-label="Reveal Firhan's hidden automotive silhouette">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=85" alt="Portrait placeholder — replace with Firhan's photo">
+          <div class="portrait-overlay"><span class="portrait-hint">HOVER TO REVEAL</span><div class="hidden-silhouette">✦<br><small>THE DRIVER<br>WITHIN</small></div></div>
+          <span class="portrait-index">FIG. 01 — THE MAIN CHARACTER</span>
+        </div>
+        <div class="sticker sticker-top">NO<br>REWIND<br><span>↗</span></div><div class="sticker sticker-bottom">MADE OF<br>MEMORIES<span>✳</span></div>
+        <div class="visual-caption"><span>PERSONAL ARCHIVE</span><span>01 / 2026</span></div>
+      </div>
+      <div class="hero-side-note">SCROLL A LITTLE. STAY A WHILE.</div>
+    </section>
+
+    <section class="ticker" aria-label="Interests"><div class="ticker-track"><span>CAR CULTURE ✳ PERSONALITY ✳ MEMORIES ✳ AMBITION ✳ GOOD VIBES ✳ </span><span>CAR CULTURE ✳ PERSONALITY ✳ MEMORIES ✳ AMBITION ✳ GOOD VIBES ✳ </span></div></section>
+
+    <section class="section-wrap quick-section" id="quick-facts">
+      <div class="section-heading reveal"><div><span class="eyebrow">A QUICK INTRO / 02</span><h2>The basics,<br><em>but make it fun.</em></h2></div><p>Tap a card. There's more to every little detail than meets the eye.</p></div>
+      <div class="fact-grid">
+        <button class="fact-card reveal" data-detail="A name, a story, and a lot more chapters to come." aria-label="More about the name"><span class="fact-number">01</span><span class="fact-icon">✳</span><strong>Firhan Adib</strong><small>THE NAME</small><span class="card-arrow">↗</span></button>
+        <button class="fact-card fact-card-accent reveal delay-1" data-detail="A car enthusiast who appreciates design, engineering, speed, and the culture around automobiles." aria-label="More about the car enthusiast"><span class="fact-number">02</span><span class="fact-icon">⌁</span><strong>Car enthusiast</strong><small>THE INTEREST</small><span class="card-arrow">↗</span></button>
+        <button class="fact-card reveal delay-2" data-detail="Still learning, growing, and figuring out what the next chapter should look like." aria-label="More about the journey"><span class="fact-number">03</span><span class="fact-icon">↗</span><strong>Work in progress</strong><small>THE JOURNEY</small><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="fact-detail" id="factDetail" aria-live="polite"><span class="detail-symbol">✳</span><p>Choose a card above to reveal a little more.</p></div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Automotive design detail"></div>
+      <div class="feature-copy reveal"><span class="eyebrow">A THING ABOUT ME / 03</span><h2>Some people see cars.<br>I see <em>stories on wheels.</em></h2><p>From the shape of a design to the feeling of a drive, automobiles are more than just machines. They're a whole world of creativity, character, and passion.</p><a href="background.html" class="text-link">Read my story <span>↗</span></a></div>
+      <span class="feature-number">03</span>
+    </section>
+
+    <section class="section-wrap closing-section reveal"><span class="eyebrow">KEEP EXPLORING</span><h2>There's more<br>behind the <em>first impression.</em></h2><a href="gallery.html" class="button button-light">Take a look around <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">F.</span><span>FIRHAN <i>ADIB</i></span></a><span>AN INTERACTIVE PERSONAL PROFILE</span><span>© 2026 — MADE TO BE EXPLORED</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body></html>
